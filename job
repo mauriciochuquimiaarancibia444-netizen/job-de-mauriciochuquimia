@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Libro de Job - Capítulos 1 al 10</title>
+<link rel="website icon" type= "png"
+  href="job.jpg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f1ea;
+            color: #333;
+        }
+
+        header {
+            background: #4b3621;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        nav {
+            background: #2f2419;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e6c88b;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .entrada {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .entrada h2 {
+            color: #4b3621;
+            margin-bottom: 15px;
+            font-size: 27px;
+        }
+
+        .entrada p {
+            font-size: 17px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .capitulos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            background: #faf7f0;
+            border-left: 5px solid #8b6b3f;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .tarjeta h3 {
+            color: #4b3621;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .enseñanza {
+            background: #e8dcc5;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .enseñanza h2 {
+            color: #4b3621;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #2f2419;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .entrada {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📖 El Libro de Job</h1>
+        <p>Resumen de los capítulos 1 al 10</p>
+    </header>
+
+    <nav>
+        <!-- MENÚ -->
+<nav class="menu">
+    <div class="Job">📖 JOB</div>
+
+    <div class="menu-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#capitulos">Capítulos 1-5</a>
+        <a href="#capitulos5-10">Capítulos 5-10</a>
+        <a href="#enseñanza">Enseñanza</a>
+        <a href="#oracion">Oración</a>
+    </div>
+</nav>
+    </nav>
+
+    <main class="contenedor">
+
+        <section class="entrada" id="inicio">
+            <h2>🌿 Una historia de fe y perseverancia</h2>
+
+            <p>
+                El libro de Job presenta la historia de un hombre justo, bueno y
+                fiel a Dios que, a pesar de tener una vida tranquila y una familia,
+                enfrenta grandes dificultades. A través de sus experiencias se
+                reflexiona sobre la fe, el sufrimiento, la paciencia y la confianza
+                en Dios.
+            </p>
+        </section>
+
+        <section class="entrada" id="capitulos">
+
+            <h2> Capítulos 1 al 5: El comienzo de las pruebas</h2>
+
+            <p>
+                En los primeros capítulos conocemos a Job, un hombre muy rico,
+                respetado y dedicado a Dios. Tenía una familia numerosa y muchas
+                posesiones. Sin embargo, Satanás puso a prueba su fe y Dios permitió
+                que Job perdiera sus riquezas, sus animales y a sus hijos.
+                A pesar de recibir tantas desgracias, Job no abandonó su fe.
+            </p>
+
+            <p>
+                En el capítulo 2, Job también enfermó gravemente y sufrió mucho.
+                Su esposa le aconsejó que dejara de confiar en Dios, pero él decidió
+                mantenerse firme. Después llegaron sus tres amigos: Elifaz, Bildad
+                y Zofar, quienes se sentaron junto a él para acompañarlo en su dolor.
+            </p>
+
+            <p>
+                En el capítulo 3, Job expresó profundamente su tristeza y se
+                preguntó por qué había nacido. En los capítulos 4 y 5, Elifaz
+                comenzó a hablarle y le explicó que, según su pensamiento,
+                el sufrimiento podía ser consecuencia de los errores de una persona.
+                También le aconsejó buscar a Dios.
+            </p>
+
+            <div class="capitulos">
+
+                <div class="tarjeta">
+                    <h3>Capítulo 1</h3>
+                    <p>
+                        Job pierde sus riquezas, sus animales y a sus hijos,
+                        pero mantiene su confianza en Dios.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Capítulo 2</h3>
+                    <p>
+                        Job enferma gravemente y recibe la visita de sus tres amigos.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Capítulo 3</h3>
+                    <p>
+                        Job expresa su profunda tristeza y lamenta haber nacido.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Capítulos 4 y 5</h3>
+                    <p>
+                        Elifaz habla con Job y le aconseja buscar a Dios.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="entrada">
+
+            <h2> Capítulos 5 al 10: Job busca respuestas</h2>
+
+            <p>
+                A partir del capítulo 5, Job continúa enfrentando una situación
+                muy difícil. Sus amigos intentan encontrar una explicación para
+                su sufrimiento, pero sus palabras no logran darle consuelo.
+                Job siente que ellos no comprenden realmente lo que está viviendo.
+            </p>
+
+            <p>
+                En el capítulo 6, Job explica que su dolor es demasiado grande
+                y que por eso se encuentra desesperado. En el capítulo 7, habla
+                de lo difícil que se ha vuelto su vida y le pregunta a Dios por
+                qué permite que sufra de esa manera.
+            </p>
+
+            <p>
+                En los capítulos 8 y 9, Bildad y Job continúan conversando.
+                Bildad sostiene que Dios es justo, mientras Job reconoce que
+                Dios tiene un gran poder, pero sigue sin comprender por qué
+                una persona justa puede sufrir.
+            </p>
+
+            <p>
+                En el capítulo 10, Job expresa nuevamente su tristeza y le pide
+                a Dios una explicación sobre lo que está sucediendo.
+            </p>
+
+        </section>
+
+        <section class="enseñanza" id="enseñanza">
+
+            <h2> Enseñanza</h2>
+
+            <p>
+                Los capítulos 1 al 10 de Job nos enseñan que la vida puede
+                presentar momentos difíciles que no siempre podemos comprender.
+                También muestran que tener fe no significa no sentir tristeza
+                o hacer preguntas, sino continuar buscando esperanza incluso
+                en medio de los problemas.
+            </p>
+
+            <p>
+                Job representa la perseverancia, la paciencia y la búsqueda
+                de respuestas. Su historia nos invita a reflexionar sobre la
+                importancia de mantener la esperanza y de acompañar y comprender
+                a las personas que están sufriendo.
+            </p>
+
+        </section>
+        <!-- ORACIÓN -->
+<section class="oracion">
+
+    <h2> Oración inspirada en Job</h2>
+
+    <img 
+        src="job.jpg" 
+        alt="Oración y fe"
+        class="imagen-oracion"
+    >
+
+    <p>
+        Señor Dios, así como Job permaneció firme en medio de las dificultades,
+        ayúdanos a mantener nuestra fe y esperanza cuando enfrentemos momentos
+        difíciles. Danos fuerza para no rendirnos, paciencia para esperar y un
+        corazón lleno de amor para ayudar a las personas que lo necesitan.
+    </p>
+
+    <p>
+        Enséñanos a confiar en Ti aun cuando no comprendamos lo que sucede.
+        Ayúdanos a ser personas buenas, solidarias y agradecidas, y a valorar
+        cada bendición que recibimos. Que podamos seguir el ejemplo de Job,
+        teniendo perseverancia y confianza en tu voluntad.
+    </p>
+
+    <p class="amen">
+        <strong>Amén.</strong>
+    </p>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p> Blog bíblico - El Libro de Job</p>
+        <p>Capítulos 1 al 10</p>
+        <p>mauricio chuquimia creador de la pagina</p>
+    </footer>
+
+</body>
+</html>
